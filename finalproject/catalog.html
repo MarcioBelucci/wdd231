@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equipment Catalog | MB Fly</title>
+  <meta name="description" content="Filter fly fishing equipment by category, brand, price, and skill level, and save favorites for your quote.">
+  <meta name="author" content="Marcio Belucci">
+  <meta property="og:title" content="Equipment Catalog | MB Fly">
+  <meta property="og:description" content="Filter fly fishing equipment by category, brand, price, and skill level, and save favorites for your quote.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://marciobelucci.github.io/wdd231/finalproject/catalog.html">
+  <meta property="og:image" content="https://marciobelucci.github.io/wdd231/finalproject/images/mb-fly.webp">
+  <meta property="og:image:alt" content="MB Fly. Equipment for fly fishing.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/large.css">
+  <script type="module" src="scripts/navigation.js"></script>
+  <script type="module" src="scripts/catalog.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">MB Fly</a>
+      <button class="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation" hidden>☰</button>
+      <nav id="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="catalog.html" aria-current="page">Catalog</a>
+      <a href="quote.html">Quote</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+
+    <h1>Equipment catalog</h1>
+    <p>Filter by what you need and save products for your quote.</p>
+    <fieldset id="filters" class="filters">
+      <legend>Filter products</legend>
+      <label>Category<select name="category"><option value="">All categories</option></select></label>
+      <label>Brand<select name="brand"><option value="">All brands</option></select></label>
+      <label>Skill level<select name="level"><option value="">All levels</option></select></label>
+      <label>Maximum price (USD)<input name="price" type="number" min="0" step="0.01" inputmode="decimal"></label>
+      <label class="checkbox"><input name="favorites" type="checkbox"> Favorites only</label>
+    </fieldset>
+    <p id="catalog-status" role="status">Loading equipment…</p>
+    <div id="products" class="grid"></div>
+    <dialog id="details" aria-labelledby="details-title">
+      <h2 id="details-title">Product details</h2>
+      <p id="details-description"></p>
+      <form method="dialog"><button type="submit" autofocus>Close details</button></form>
+    </dialog>
+
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 MB Fly · Fly fishing equipment · <a href="siteplan/siteplan.html">Site plan</a></div>
+  </footer>
+  
+</body>
+</html>

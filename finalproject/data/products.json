@@ -1,0 +1,137 @@
+[
+  {
+    "id": "1",
+    "name": "Brook 5-Weight Rod",
+    "category": "Rods",
+    "brand": "Riverbend",
+    "price": 129,
+    "level": "Beginner",
+    "description": "A medium-action nine-foot rod for learning to cast on streams and small rivers."
+  },
+  {
+    "id": "2",
+    "name": "Creek 3-Weight Rod",
+    "category": "Rods",
+    "brand": "Alder Water",
+    "price": 159,
+    "level": "Intermediate",
+    "description": "A short, light rod for tight casts under branches and along small creeks."
+  },
+  {
+    "id": "3",
+    "name": "Windward 8-Weight Rod",
+    "category": "Rods",
+    "brand": "North Drift",
+    "price": 259,
+    "level": "Advanced",
+    "description": "A fast-action rod for windy water and heavier streamers."
+  },
+  {
+    "id": "4",
+    "name": "Brook Large-Arbor Reel",
+    "category": "Reels",
+    "brand": "Riverbend",
+    "price": 69,
+    "level": "Beginner",
+    "description": "A simple large-arbor reel sized to balance a five-weight freshwater rod."
+  },
+  {
+    "id": "5",
+    "name": "Granite Sealed-Drag Reel",
+    "category": "Reels",
+    "brand": "North Drift",
+    "price": 149,
+    "level": "Advanced",
+    "description": "A sealed drag helps keep the reel running in wet and sandy conditions."
+  },
+  {
+    "id": "6",
+    "name": "Cedar Click Reel",
+    "category": "Reels",
+    "brand": "Alder Water",
+    "price": 89,
+    "level": "Intermediate",
+    "description": "A lightweight click-pawl reel for close-range trout fishing."
+  },
+  {
+    "id": "7",
+    "name": "Easy Cast Floating Line",
+    "category": "Lines",
+    "brand": "Riverbend",
+    "price": 39,
+    "level": "Beginner",
+    "description": "A weight-forward floating line for learning basic freshwater casts."
+  },
+  {
+    "id": "8",
+    "name": "Quiet Water Tapered Line",
+    "category": "Lines",
+    "brand": "Alder Water",
+    "price": 59,
+    "level": "Intermediate",
+    "description": "A long front taper for soft presentations in clear water."
+  },
+  {
+    "id": "9",
+    "name": "Deep Run Sink-Tip Line",
+    "category": "Lines",
+    "brand": "North Drift",
+    "price": 79,
+    "level": "Advanced",
+    "description": "A sinking tip helps carry streamers below the surface in deeper runs."
+  },
+  {
+    "id": "10",
+    "name": "Elk Hair Caddis Set",
+    "category": "Flies",
+    "brand": "Alder Water",
+    "price": 12,
+    "level": "Beginner",
+    "description": "A buoyant dry fly assortment for riffles and active caddis hatches."
+  },
+  {
+    "id": "11",
+    "name": "Pheasant Tail Nymph Set",
+    "category": "Flies",
+    "brand": "Riverbend",
+    "price": 14,
+    "level": "Intermediate",
+    "description": "A set of subsurface patterns that imitate common mayfly nymphs."
+  },
+  {
+    "id": "12",
+    "name": "Olive Streamer Set",
+    "category": "Flies",
+    "brand": "North Drift",
+    "price": 18,
+    "level": "Advanced",
+    "description": "Weighted streamers for fishing deeper pools and swinging across current."
+  },
+  {
+    "id": "13",
+    "name": "Pocket Fly Box",
+    "category": "Accessories",
+    "brand": "Riverbend",
+    "price": 16,
+    "level": "Beginner",
+    "description": "A compact box with slotted foam for organizing dry flies and nymphs."
+  },
+  {
+    "id": "14",
+    "name": "Fine Tip Forceps",
+    "category": "Accessories",
+    "brand": "Alder Water",
+    "price": 22,
+    "level": "Intermediate",
+    "description": "Narrow jaws reach small hooks and help pinch barbs before fishing."
+  },
+  {
+    "id": "15",
+    "name": "Rubber-Mesh Landing Net",
+    "category": "Accessories",
+    "brand": "North Drift",
+    "price": 54,
+    "level": "Beginner",
+    "description": "A short-handle net with rubber mesh for landing and releasing trout."
+  }
+]

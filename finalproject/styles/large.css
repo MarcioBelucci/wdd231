@@ -1,0 +1,25 @@
+@media (min-width: 704px) {
+  nav {
+    flex-direction: row;
+    flex-basis: auto;
+    padding-top: 0;
+  }
+  h1 {
+    font-size: 3.25rem;
+  }
+  main {
+    padding-block: 3rem;
+  }
+  .hero {
+    padding: 3.5rem;
+  }
+  .hero h1 {
+    max-width: 25rem;
+  }
+}
+
+@media (min-width: 1152px) {
+  .wrap {
+    margin-inline: auto;
+  }
+}

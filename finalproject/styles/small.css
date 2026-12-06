@@ -1,0 +1,297 @@
+:root {
+  --green: #1f4d3a;
+  --cream: #f5f1e6;
+  --orange: #e07a2f;
+  --ink: #1b1b1b;
+  --paper: #fffdf7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  min-height: stretch;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+.brand,
+.button,
+button {
+  font-family: Montserrat, Arial, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--green);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--green);
+  text-underline-offset: 0.22rem;
+}
+
+.wrap {
+  inline-size: stretch;
+  max-inline-size: 70rem;
+  margin-inline: 1rem;
+}
+
+header,
+footer {
+  background: var(--green);
+  color: var(--cream);
+}
+
+header a,
+footer a {
+  color: inherit;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 0.75rem;
+}
+
+.brand {
+  font-size: 1.45rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  flex-basis: stretch;
+  gap: 0.25rem;
+  padding-top: 0.75rem;
+}
+
+nav a {
+  padding: 0.55rem 0.8rem;
+  text-decoration: none;
+  border-radius: 0.35rem;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  background: var(--cream);
+  color: var(--green);
+}
+
+.menu {
+  padding-inline: 0.8rem;
+  font-size: 1.2rem;
+}
+
+main {
+  flex: 1;
+  padding-block: 1.5rem;
+}
+
+footer {
+  padding-block: 1.25rem;
+}
+
+/* Home page */
+.hero {
+  background: var(--green);
+  color: var(--cream);
+  padding: 1.25rem;
+  border-radius: 0.85rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  color: inherit;
+  max-width: 16rem;
+}
+
+.hero p {
+  max-width: 24rem;
+  margin-bottom: 1.4rem;
+}
+
+.button,
+button {
+  display: inline-block;
+  background: var(--orange);
+  color: var(--ink);
+  border: 1px solid transparent;
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.35rem;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.button:hover,
+button:hover {
+  text-decoration: underline;
+}
+
+button[aria-pressed="true"] {
+  background: var(--green);
+  color: var(--cream);
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+header button:focus-visible,
+.hero .button:focus-visible {
+  outline-color: var(--cream);
+}
+
+/* Catalog and cards */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.grid > * {
+  flex: 1 1 16rem;
+  min-inline-size: 0;
+}
+
+.card,
+.filters,
+.quote {
+  background: var(--paper);
+  border: 1px solid #c7c5b7;
+  padding: 1.1rem;
+  border-radius: 0.65rem;
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  font-size: 1.17rem;
+}
+
+.card dl,
+#quote-summary dl {
+  margin-block: 0.75rem;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0 0 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.filters > label {
+  flex: 1 1 11rem;
+  min-inline-size: 0;
+}
+
+/* Forms and dialog */
+label {
+  font-weight: 600;
+}
+
+input,
+textarea,
+select {
+  display: block;
+  inline-size: stretch;
+  min-width: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--green);
+  border-radius: 0.25rem;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+.checkbox {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+input[type="checkbox"] {
+  width: auto;
+}
+
+.quote {
+  max-width: 42rem;
+  display: grid;
+  gap: 0.65rem;
+  justify-items: start;
+}
+
+fieldset {
+  min-width: 0;
+  inline-size: stretch;
+  border: 1px solid var(--green);
+  border-radius: 0.25rem;
+}
+
+fieldset p {
+  margin: 0;
+}
+
+dialog {
+  inline-size: stretch;
+  max-inline-size: 34rem;
+  inset-inline: 1rem;
+  padding: 1.5rem;
+  border: 2px solid var(--green);
+  border-radius: 0.65rem;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
