@@ -18,11 +18,27 @@ function addElement(parent, tag, text) {
 function createCard(product, isFavorite) {
   const card = document.createElement("article");
   card.className = "card";
+  if (product.image?.src) {
+    const { src, alt, width, height } = product.image;
+    const image = document.createElement("img");
+    image.className = "product-image";
+    image.alt = alt ?? "";
+    image.loading = "lazy";
+    image.decoding = "async";
+    if (Number.isInteger(width) && width > 0 && Number.isInteger(height) && height > 0) {
+      image.width = width;
+      image.height = height;
+    }
+    image.addEventListener("error", () => image.remove(), { once: true });
+    card.append(image);
+    image.src = src;
+  }
+
   addElement(card, "h2", product.name);
   const properties = addElement(card, "dl", "");
   for (const [label, value] of [
     ["Category", product.category], ["Brand", product.brand],
-    ["Price", currency.format(product.price)], ["Skill level", product.level]
+    ["Price", product.price === null ? "Request a quote" : currency.format(product.price)], ["Skill level", product.level]
   ]) {
     addElement(properties, "dt", label);
     addElement(properties, "dd", value);
@@ -58,7 +74,7 @@ function render() {
   const maxPrice = controls.price.value;
   const visible = inventory.filter((item) =>
     filterNames.every((key) => !controls[key].value || item[key] === controls[key].value) &&
-    (maxPrice === "" || item.price <= Number(maxPrice)) &&
+    (maxPrice === "" || (item.price !== null && item.price <= Number(maxPrice))) &&
     (!controls.favorites.checked || savedIds.has(item.id))
   );
   products.replaceChildren(...visible.map((item) => createCard(item, savedIds.has(item.id))));

@@ -197,6 +197,15 @@ header button:focus-visible,
   border-radius: 0.65rem;
 }
 
+.product-image {
+  display: block;
+  inline-size: stretch;
+  block-size: 12rem;
+  margin-bottom: 0.75rem;
+  border-radius: 0.35rem;
+  object-fit: contain;
+}
+
 .card h2,
 .card h3 {
   margin-top: 0;

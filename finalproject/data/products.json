@@ -1,137 +1,227 @@
 [
   {
     "id": "1",
-    "name": "Brook 5-Weight Rod",
+    "name": "Brook 5-Weight Fly Rod",
     "category": "Rods",
     "brand": "Riverbend",
     "price": 129,
     "level": "Beginner",
-    "description": "A medium-action nine-foot rod for learning to cast on streams and small rivers."
-  },
-  {
-    "id": "2",
-    "name": "Creek 3-Weight Rod",
-    "category": "Rods",
-    "brand": "Alder Water",
-    "price": 159,
-    "level": "Intermediate",
-    "description": "A short, light rod for tight casts under branches and along small creeks."
+    "description": "Four-piece 5-weight fly rod with a cork grip for freshwater trout.",
+    "image": {
+      "src": "images/products/rod-5.webp",
+      "alt": "Four-piece fly rod with a cork grip and dark blue blank",
+      "width": 1472,
+      "height": 600
+    }
   },
   {
     "id": "3",
-    "name": "Windward 8-Weight Rod",
+    "name": "Windward 8-Weight Fly Rod",
     "category": "Rods",
     "brand": "North Drift",
     "price": 259,
     "level": "Advanced",
-    "description": "A fast-action rod for windy water and heavier streamers."
+    "description": "Four-piece, nine-foot 8-weight fly rod with a cork grip and carrying sleeve.",
+    "image": {
+      "src": "images/products/rod-8.webp",
+      "alt": "Four-piece 8-weight fly rod with a cork grip and black sleeve",
+      "width": 800,
+      "height": 866
+    }
   },
   {
     "id": "4",
-    "name": "Brook Large-Arbor Reel",
+    "name": "Brook 5-Weight Aluminum Fly Reel",
     "category": "Reels",
     "brand": "Riverbend",
     "price": 69,
     "level": "Beginner",
-    "description": "A simple large-arbor reel sized to balance a five-weight freshwater rod."
-  },
-  {
-    "id": "5",
-    "name": "Granite Sealed-Drag Reel",
-    "category": "Reels",
-    "brand": "North Drift",
-    "price": 149,
-    "level": "Advanced",
-    "description": "A sealed drag helps keep the reel running in wet and sandy conditions."
-  },
-  {
-    "id": "6",
-    "name": "Cedar Click Reel",
-    "category": "Reels",
-    "brand": "Alder Water",
-    "price": 89,
-    "level": "Intermediate",
-    "description": "A lightweight click-pawl reel for close-range trout fishing."
+    "description": "Gold-tone aluminum fly reel with a ventilated spool for a 5-weight outfit.",
+    "image": {
+      "src": "images/products/reel-5-aluminium.webp",
+      "alt": "Two views of a gold-tone aluminum fly reel",
+      "width": 800,
+      "height": 779
+    }
   },
   {
     "id": "7",
-    "name": "Easy Cast Floating Line",
+    "name": "Easy Cast 4-Weight Floating Line",
     "category": "Lines",
     "brand": "Riverbend",
     "price": 39,
     "level": "Beginner",
-    "description": "A weight-forward floating line for learning basic freshwater casts."
-  },
-  {
-    "id": "8",
-    "name": "Quiet Water Tapered Line",
-    "category": "Lines",
-    "brand": "Alder Water",
-    "price": 59,
-    "level": "Intermediate",
-    "description": "A long front taper for soft presentations in clear water."
-  },
-  {
-    "id": "9",
-    "name": "Deep Run Sink-Tip Line",
-    "category": "Lines",
-    "brand": "North Drift",
-    "price": 79,
-    "level": "Advanced",
-    "description": "A sinking tip helps carry streamers below the surface in deeper runs."
-  },
-  {
-    "id": "10",
-    "name": "Elk Hair Caddis Set",
-    "category": "Flies",
-    "brand": "Alder Water",
-    "price": 12,
-    "level": "Beginner",
-    "description": "A buoyant dry fly assortment for riffles and active caddis hatches."
-  },
-  {
-    "id": "11",
-    "name": "Pheasant Tail Nymph Set",
-    "category": "Flies",
-    "brand": "Riverbend",
-    "price": 14,
-    "level": "Intermediate",
-    "description": "A set of subsurface patterns that imitate common mayfly nymphs."
-  },
-  {
-    "id": "12",
-    "name": "Olive Streamer Set",
-    "category": "Flies",
-    "brand": "North Drift",
-    "price": 18,
-    "level": "Advanced",
-    "description": "Weighted streamers for fishing deeper pools and swinging across current."
+    "description": "Bright yellow-green 4-weight floating line for lighter freshwater setups.",
+    "image": {
+      "src": "images/products/line-4-floating.webp",
+      "alt": "Coiled bright yellow-green floating fly line",
+      "width": 950,
+      "height": 620
+    }
   },
   {
     "id": "13",
-    "name": "Pocket Fly Box",
+    "name": "Blue Fly Box",
     "category": "Accessories",
     "brand": "Riverbend",
     "price": 16,
     "level": "Beginner",
-    "description": "A compact box with slotted foam for organizing dry flies and nymphs."
+    "description": "Blue fly box with red latches for carrying dry flies, nymphs, and streamers.",
+    "image": {
+      "src": "images/products/fly-box.webp",
+      "alt": "Blue fly box with red latches and an illustrated fly",
+      "width": 800,
+      "height": 625
+    }
   },
   {
-    "id": "14",
-    "name": "Fine Tip Forceps",
-    "category": "Accessories",
-    "brand": "Alder Water",
-    "price": 22,
+    "id": "16",
+    "name": "Goose Biot Assortment",
+    "category": "Fly Tying",
+    "brand": "Riverbend",
+    "price": 6.5,
     "level": "Intermediate",
-    "description": "Narrow jaws reach small hooks and help pinch barbs before fishing."
+    "description": "Thin feather strips for tying tails, wing cases, and segmented bodies.",
+    "image": {
+      "src": "images/products/biot.webp",
+      "alt": "Assorted biot strips in red, black, green, and yellow",
+      "width": 800,
+      "height": 640
+    }
   },
   {
-    "id": "15",
-    "name": "Rubber-Mesh Landing Net",
+    "id": "17",
+    "name": "Bass Pro Shops Cap",
+    "category": "Accessories",
+    "brand": "Bass Pro Shops",
+    "price": 19.95,
+    "level": "All levels",
+    "description": "A red and black cap for a day on the water.",
+    "image": {
+      "src": "images/products/cap.webp",
+      "alt": "Red and black mesh cap with a Bass Pro Shops logo",
+      "width": 800,
+      "height": 764
+    }
+  },
+  {
+    "id": "18",
+    "name": "Fly Rod and Reel Carrying Case",
     "category": "Accessories",
     "brand": "North Drift",
-    "price": 54,
+    "price": 44.0,
+    "level": "All levels",
+    "description": "A case with a shoulder strap and a compartment shaped to hold an attached reel.",
+    "image": {
+      "src": "images/products/case.webp",
+      "alt": "Long black carrying case with a shoulder strap and reel compartment",
+      "width": 800,
+      "height": 845
+    }
+  },
+  {
+    "id": "19",
+    "name": "Deer Hair for Fly Tying",
+    "category": "Fly Tying",
+    "brand": "Alder Water",
+    "price": 7.5,
+    "level": "Intermediate",
+    "description": "Deer hair for tying buoyant wings and heads on fly patterns.",
+    "image": {
+      "src": "images/products/deer-hair.webp",
+      "alt": "Two patches of brown deer hair beside a tied fly",
+      "width": 800,
+      "height": 634
+    }
+  },
+  {
+    "id": "20",
+    "name": "Rotary Fly-Tying Vise",
+    "category": "Fly Tying",
+    "brand": "Alder Water",
+    "price": 79.0,
+    "level": "All levels",
+    "description": "A bench-mounted vise with rotating jaws for holding a hook while tying flies.",
+    "image": {
+      "src": "images/products/fly-tying-vise.webp",
+      "alt": "Fly-tying vise with a bench clamp and a ceramic-tip bobbin shown beside it",
+      "width": 800,
+      "height": 838
+    }
+  },
+  {
+    "id": "21",
+    "name": "Fly Line Backing",
+    "category": "Lines",
+    "brand": "Riverbend",
+    "price": 12.5,
+    "level": "All levels",
+    "description": "Backing line that goes on the reel underneath the fly line.",
+    "image": {
+      "src": "images/products/line-backing.webp",
+      "alt": "Spool of fluorescent yellow-green backing line",
+      "width": 800,
+      "height": 778
+    }
+  },
+  {
+    "id": "22",
+    "name": "6-Weight Black ABS Fly Reel",
+    "category": "Reels",
+    "brand": "Riverbend",
+    "price": 29.0,
     "level": "Beginner",
-    "description": "A short-handle net with rubber mesh for landing and releasing trout."
+    "description": "A black ABS fly reel for a 6-weight setup.",
+    "image": {
+      "src": "images/products/reel-6-black-abs.webp",
+      "alt": "Black ABS fly reel with a ventilated spool",
+      "width": 800,
+      "height": 818
+    }
+  },
+  {
+    "id": "23",
+    "name": "6-Weight Gold and Green Fly Reel",
+    "category": "Reels",
+    "brand": "North Drift",
+    "price": 95.0,
+    "level": "Intermediate",
+    "description": "A gold and green fly reel for a 6-weight setup.",
+    "image": {
+      "src": "images/products/reel-6-goldgreen.webp",
+      "alt": "Fly reel with a dark green frame and gold spool",
+      "width": 800,
+      "height": 796
+    }
+  },
+  {
+    "id": "24",
+    "name": "8-Weight Turquoise Fly Reel",
+    "category": "Reels",
+    "brand": "Sougayilang",
+    "price": 84.0,
+    "level": "Intermediate",
+    "description": "A fly reel for pairing with an 8-weight outfit.",
+    "image": {
+      "src": "images/products/reel-8.webp",
+      "alt": "Turquoise Sougayilang fly reel with a black center hub",
+      "width": 800,
+      "height": 898
+    }
+  },
+  {
+    "id": "25",
+    "name": "Padded Fly Reel Cover",
+    "category": "Accessories",
+    "brand": "Alder Water",
+    "price": 15.5,
+    "level": "All levels",
+    "description": "A soft cover that slips over the reel while it is mounted on the rod.",
+    "image": {
+      "src": "images/products/reel-case.webp",
+      "alt": "Black fly reel cover with blue trim fitted to a cork-handled rod",
+      "width": 829,
+      "height": 600
+    }
   }
 ]
