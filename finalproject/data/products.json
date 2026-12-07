@@ -8,7 +8,7 @@
     "level": "Beginner",
     "description": "Four-piece 5-weight fly rod with a cork grip for freshwater trout.",
     "image": {
-      "src": "images/products/rod-5.webp",
+      "src": "images/rod-5.webp",
       "alt": "Four-piece fly rod with a cork grip and dark blue blank",
       "width": 1472,
       "height": 600
@@ -23,7 +23,7 @@
     "level": "Advanced",
     "description": "Four-piece, nine-foot 8-weight fly rod with a cork grip and carrying sleeve.",
     "image": {
-      "src": "images/products/rod-8.webp",
+      "src": "images/rod-8.webp",
       "alt": "Four-piece 8-weight fly rod with a cork grip and black sleeve",
       "width": 800,
       "height": 866
@@ -38,7 +38,7 @@
     "level": "Beginner",
     "description": "Gold-tone aluminum fly reel with a ventilated spool for a 5-weight outfit.",
     "image": {
-      "src": "images/products/reel-5-aluminium.webp",
+      "src": "images/reel-5-aluminium.webp",
       "alt": "Two views of a gold-tone aluminum fly reel",
       "width": 800,
       "height": 779
@@ -53,7 +53,7 @@
     "level": "Beginner",
     "description": "Bright yellow-green 4-weight floating line for lighter freshwater setups.",
     "image": {
-      "src": "images/products/line-4-floating.webp",
+      "src": "images/line-4-floating.webp",
       "alt": "Coiled bright yellow-green floating fly line",
       "width": 950,
       "height": 620
@@ -68,7 +68,7 @@
     "level": "Beginner",
     "description": "Blue fly box with red latches for carrying dry flies, nymphs, and streamers.",
     "image": {
-      "src": "images/products/fly-box.webp",
+      "src": "images/fly-box.webp",
       "alt": "Blue fly box with red latches and an illustrated fly",
       "width": 800,
       "height": 625
@@ -83,7 +83,7 @@
     "level": "Intermediate",
     "description": "Thin feather strips for tying tails, wing cases, and segmented bodies.",
     "image": {
-      "src": "images/products/biot.webp",
+      "src": "images/biot.webp",
       "alt": "Assorted biot strips in red, black, green, and yellow",
       "width": 800,
       "height": 640
@@ -98,7 +98,7 @@
     "level": "All levels",
     "description": "A red and black cap for a day on the water.",
     "image": {
-      "src": "images/products/cap.webp",
+      "src": "images/cap.webp",
       "alt": "Red and black mesh cap with a Bass Pro Shops logo",
       "width": 800,
       "height": 764
@@ -113,7 +113,7 @@
     "level": "All levels",
     "description": "A case with a shoulder strap and a compartment shaped to hold an attached reel.",
     "image": {
-      "src": "images/products/case.webp",
+      "src": "images/case.webp",
       "alt": "Long black carrying case with a shoulder strap and reel compartment",
       "width": 800,
       "height": 845
@@ -128,7 +128,7 @@
     "level": "Intermediate",
     "description": "Deer hair for tying buoyant wings and heads on fly patterns.",
     "image": {
-      "src": "images/products/deer-hair.webp",
+      "src": "images/deer-hair.webp",
       "alt": "Two patches of brown deer hair beside a tied fly",
       "width": 800,
       "height": 634
@@ -143,7 +143,7 @@
     "level": "All levels",
     "description": "A bench-mounted vise with rotating jaws for holding a hook while tying flies.",
     "image": {
-      "src": "images/products/fly-tying-vise.webp",
+      "src": "images/fly-tying-vise.webp",
       "alt": "Fly-tying vise with a bench clamp and a ceramic-tip bobbin shown beside it",
       "width": 800,
       "height": 838
@@ -158,7 +158,7 @@
     "level": "All levels",
     "description": "Backing line that goes on the reel underneath the fly line.",
     "image": {
-      "src": "images/products/line-backing.webp",
+      "src": "images/line-backing.webp",
       "alt": "Spool of fluorescent yellow-green backing line",
       "width": 800,
       "height": 778
@@ -173,7 +173,7 @@
     "level": "Beginner",
     "description": "A black ABS fly reel for a 6-weight setup.",
     "image": {
-      "src": "images/products/reel-6-black-abs.webp",
+      "src": "images/reel-6-black-abs.webp",
       "alt": "Black ABS fly reel with a ventilated spool",
       "width": 800,
       "height": 818
@@ -188,7 +188,7 @@
     "level": "Intermediate",
     "description": "A gold and green fly reel for a 6-weight setup.",
     "image": {
-      "src": "images/products/reel-6-goldgreen.webp",
+      "src": "images/reel-6-goldgreen.webp",
       "alt": "Fly reel with a dark green frame and gold spool",
       "width": 800,
       "height": 796
@@ -203,7 +203,7 @@
     "level": "Intermediate",
     "description": "A fly reel for pairing with an 8-weight outfit.",
     "image": {
-      "src": "images/products/reel-8.webp",
+      "src": "images/reel-8.webp",
       "alt": "Turquoise Sougayilang fly reel with a black center hub",
       "width": 800,
       "height": 898
@@ -218,7 +218,7 @@
     "level": "All levels",
     "description": "A soft cover that slips over the reel while it is mounted on the rod.",
     "image": {
-      "src": "images/products/reel-case.webp",
+      "src": "images/reel-case.webp",
       "alt": "Black fly reel cover with blue trim fitted to a cork-handled rod",
       "width": 829,
       "height": 600
