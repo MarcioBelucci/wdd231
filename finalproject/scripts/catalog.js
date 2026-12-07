@@ -90,7 +90,12 @@ async function loadCatalog() {
     for (const key of filterNames) {
       const select = filters.elements[key];
       const options = [...new Set(inventory.map((item) => item[key]))].sort();
-      select.append(...options.map((value) => new Option(value, value)));
+      select.append(...options.map((value) => {
+        const label = key === "level" && value === "All levels"
+          ? "Suitable for any level"
+          : value;
+        return new Option(label, value);
+      }));
       if (options.includes(params.get(key))) select.value = params.get(key);
     }
     filters.addEventListener("input", render);
